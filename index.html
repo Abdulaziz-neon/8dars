@@ -1,12 +1,720 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Document</title>
     <script src="./app.js" defer></script>
-</head>
-<body>
-    
-</body>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body class="m-4">
+    <nav class="bg-[#262D33] text-white text-[14px] p-3">
+      <div class="items-center flex justify-between">
+        <a href="#" class="font-bold text-lg md:hidden"
+          ><img src="./imgs/logo.png" alt=""
+        /></a>
+        <div class="md:justify-between hidden gap-[70px] md:flex">
+          <a class="hover:text-[#6E99AE]" href="#">NEWS</a>
+          <a class="hover:text-[#6E99AE]" href="#">OPINION</a>
+          <a class="hover:text-[#6E99AE]" href="#">SCIENCE</a>
+          <a class="hover:text-[#6E99AE]" href="#">LIFE</a>
+          <a class="hover:text-[#6E99AE]" href="#">TRAVEL</a>
+          <a class="hover:text-[#6E99AE]" href="#">MONEYS</a>
+          <a class="hover:text-[#6E99AE]" href="#">ART & DESIGN</a>
+          <a class="hover:text-[#6E99AE]" href="#">SPORTS</a>
+          <a class="hover:text-[#6E99AE]" href="#">PEOPLE</a>
+          <a class="hover:text-[#6E99AE]" href="#">HEALTH</a>
+          <a class="hover:text-[#6E99AE]" href="#">EDUCATION</a>
+        </div>
+        <label for="menu-toggle" class="md:hidden cursor-pointer text-2xl">
+          ☰
+        </label>
+      </div>
+      <input type="checkbox" id="menu-toggle" class="hidden" />
+      <div class="md:hidden mobile-menu px-2 py-2">
+        <a href="#">NEWS</a>
+        <a href="#">OPINION</a>
+        <a href="#">SCIENCE</a>
+        <a href="#">LIFE</a>
+        <a href="#">TRAVEL</a>
+        <a href="#">MONEYS</a>
+        <a href="#">ART & DESIGN</a>
+        <a href="#">SPORTS</a>
+        <a href="#">PEOPLE</a>
+        <a href="#">HEALTH</a>
+        <a href="#">EDUCATION</a>
+      </div>
+    </nav>
+    <main
+      class="bg-[url('./imgs/mainbg.png')] bg-center bg-cover md:items-start md:justify-between md:flex p-5"
+    >
+      <div class="md:pl-[45px]">
+        <div class="gap-2 flex mb-12 md:mb-[130px]">
+          <div><img src="./imgs/Avatar.svg" alt="" /></div>
+          <div>
+            <h4 class="text-white text-[14px]">By Benjamin Turner</h4>
+            <p class="text-white text-[12px] opacity-[40%]">Traveler</p>
+          </div>
+        </div>
+        <h4 class="text-[#4592FF] text-[12px]">Destinations</h4>
+        <h1 class="max-w-[598px] text-white text-[38px] font-bold mb-10">
+          In Southeast England, White Cliffs and Fish
+        </h1>
+        <div class="md:gap-5 md:flex">
+          <button
+            class="bg-[#4592FF] mb-[90px] text-[white] px-[22px] py-[8px] text-[14px] rounded-3xl"
+          >
+            Read more →
+          </button>
+          <div
+            class="rounded-lg relative mb-5 w-[260px] h-[85px] bg-center bg-cover overflow-hidden"
+            style="background-image: url('your-bg.jpg')"
+          >
+            <div class="bg-black/40 absolute inset-0"></div>
+            <div class="absolute inset-0 items-center flex px-3">
+              <button
+                id="playBtn"
+                class="border border-white/40 w-9 h-9 flex items-center justify-center bg-white/20 rounded-full text-white text-lg"
+              >
+                ▶
+              </button>
+              <div class="ml-2 text-white">
+                <p class="text-sm">The chalk cliff of Beachy Head</p>
+                <span id="time" class="text-xs opacity-80">00:00</span>
+              </div>
+            </div>
+            <audio id="audio" src="./imgs/mountain.mp3"></audio>
+          </div>
+        </div>
+      </div>
+      <div class="relative">
+        <input type="checkbox" id="close-card" class="peer hidden" />
+        <div
+          class="shadow bg-white p-3 rounded-lg w-68 animate-slide-in-right peer-checked:hidden"
+        >
+          <label
+            for="close-card"
+            class="absolute top-2 right-2 text-gray-400 cursor-pointer text-lg font-bold hover:text-red-500"
+          >
+            ×
+          </label>
+          <h2 class="font-semibold text-gray-600 text-sm mb-3">
+            RECOMMENDED FOR YOU
+          </h2>
+          <div class="divide-y">
+            <div class="py-2">
+              <p class="font-semibold text-xs text-green-600 uppercase">Food</p>
+              <p class="font-medium text-sm items-center flex justify-between">
+                For Chicken-Fried Steak, Too Much Is Just Enough
+                <span class="text-gray-400">➔</span>
+              </p>
+            </div>
+            <div class="py-2">
+              <p class="font-semibold text-xs text-blue-600 uppercase">Cars</p>
+              <p class="font-medium text-sm">
+                Storm Has Car Dealers Doing Swift Business
+              </p>
+            </div>
+            <div class="py-2">
+              <p class="font-semibold text-xs text-purple-600 uppercase">
+                Movies
+              </p>
+              <p class="font-medium text-sm">
+                War Is Hell? In New Military Dramas, It’s One-Dimensional
+              </p>
+            </div>
+            <div class="py-2">
+              <p class="font-semibold text-xs text-orange-600 uppercase">NFL</p>
+              <p class="font-medium text-sm items-center flex justify-between">
+                11 surprising stat rankings for active NFL players
+                <span class="text-gray-400">➔</span>
+              </p>
+            </div>
+            <div class="py-2">
+              <p class="font-semibold text-xs text-teal-600 uppercase">
+                Tech Reviews
+              </p>
+              <p class="font-medium text-sm">
+                The bookcases you can buy online and assemble yourself
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+    <section>
+      <div class="my-3 grid grid-cols-1 gap-3 md:grid-cols-2">
+        <div class="border border-cyan-300 md:flex p-3 rounded-xl mb-4">
+          <div>
+            <hr class="border-t border-dashed border-gray-300 my-3" />
+            <p class="uppercase text-[#6E99AE] text-[12px] mb-4">cars</p>
+            <h2 class="max-w-[238px] text-[23px] text-[#262D33] mb-5">
+              The joy of replicas: A $ 5 million car for $ 50,000
+            </h2>
+            <p class="max-w-[228px] text-[#4B5157] text-[14px] mb-3">
+              The 31-year-old self-taught engineer and former amateur racer
+              spends his days building artful recreations of one of most iconic
+              sports cars
+            </p>
+          </div>
+          <div>
+            <img src="./imgs/car.png" alt="" class="md:block hidden" />
+          </div>
+        </div>
+        <div
+          class="bg-center p-4 bg-cover"
+          style="background: url(./imgs/popularbg.png) no-repeat"
+        >
+          <span class="bg-[#3DC47E] py-1 px-2 text-[12px] text-white"
+            >Popular</span
+          >
+          <p class="uppercase text-[#E7D9FF] text-[12px] mb-2 mt-[120px]">
+            Art & Design
+          </p>
+          <p class="max-w-[203px] text-[16px] font-bold text-white mb-6">
+            Invisible ink: the weird world of tattoo removal – in pictures
+          </p>
+          <div class="items-center flex gap-2 mb-3">
+            <div><img src="./imgs/jessica.svg" alt="" /></div>
+            <div>
+              <p class="text-white text-[14px]">By Sarah Jenkins</p>
+              <div class="gap-1 flex">
+                <p class="text-white opacity-[40%] text-[12px]">Sept 26</p>
+                <img src="./imgs/Comment.png" alt="" />
+                <p class="text-white opacity-[40%] text-[12px]">16</p>
+                <img src="./imgs/like.png" alt="" />
+                <p class="text-white opacity-[40%] text-[12px]">832</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="md:flex">
+        <div class="rounded-2xl border border-gray-400 mb-3">
+          <div class="items-center flex justify-center">
+            <img src="./imgs/cat.png" alt="" />
+          </div>
+          <h3
+            class="text-[#262D33] max-w-[213px] text-[16px] mx-5 font-semibold my-3"
+          >
+            200+ Doomed Cats Saved From Euthanization
+          </h3>
+        </div>
+        <div class="md:grid-cols-2 grid gap-3 p-4">
+          <div class="p-5 border border-gray-400 rounded-xl mb-5">
+            <h3 class="text-[#262D33] text-[16px] mb-2">
+              Is Coffee Bad for Bones?
+            </h3>
+            <p class="text-[#4B5157] text-[14px] max-w-[300px] mb-2">
+              Coffee drinkers may excrete more calcium, but it doesn’t appear to
+              weaken bones
+            </p>
+            <p class="text-[#939699] text-[12px] mb-2">Oct 15</p>
+          </div>
+          <div class="p-5 border border-gray-400 rounded-xl mb-5">
+            <h3 class="text-[#262D33] text-[16px] mb-2">
+              Is Coffee Bad for Bones?
+            </h3>
+            <p class="text-[#4B5157] text-[14px] max-w-[300px] mb-2">
+              Coffee drinkers may excrete more calcium, but it doesn’t appear to
+              weaken bones
+            </p>
+            <p class="text-[#939699] text-[12px] mb-2">Oct 15</p>
+          </div>
+          <div class="p-5 border border-gray-400 rounded-xl mb-5">
+            <h3 class="text-[#262D33] text-[16px] mb-2">
+              Is Coffee Bad for Bones?
+            </h3>
+            <p class="text-[#4B5157] text-[14px] max-w-[300px] mb-2">
+              Coffee drinkers may excrete more calcium, but it doesn’t appear to
+              weaken bones
+            </p>
+            <p class="text-[#939699] text-[12px] mb-2">Oct 15</p>
+          </div>
+          <div class="p-5 border border-gray-400 rounded-xl mb-5">
+            <h3 class="text-[#262D33] text-[16px] mb-2">
+              Is Coffee Bad for Bones?
+            </h3>
+            <p class="text-[#4B5157] text-[14px] max-w-[300px] mb-2">
+              Coffee drinkers may excrete more calcium, but it doesn’t appear to
+              weaken bones
+            </p>
+            <p class="text-[#939699] text-[12px] mb-2">Oct 15</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section
+      class="bg-center bg-[url('./imgs/flowerbg.png')] bg-cover min-h-[280px]"
+    >
+      <div class="justify-center flex">
+        <h2
+          class="max-w-[946px] text-[20px] md:text-[28px] font-semibold text-center text-white pt-[40px] pb-[20px] md:text-[38px]"
+        >
+          The Big Bloom or «How Flowering Plants Changed the World»
+        </h2>
+      </div>
+      <div class="justify-center flex">
+        <button
+          class="bg-[#4592FF] mb-12 text-[white] px-[22px] py-[8px] text-[14px] rounded-3xl"
+        >
+          Read more →
+        </button>
+      </div>
+    </section>
+    <section
+      class="md:grid-cols-3 grid grid-cols-1 px-3 py-[25px] md:px-[70px] gap-[25px]"
+    >
+      <div class="md:col-span-2 bg-[#FFFFFF] rounded-lg">
+        <div class="md:flex flex-col gap-4 p-3 md:flex-row">
+          <img src="./imgs/flights.png" alt="" />
+          <div>
+            <div class="flex flex-col gap-2">
+              <div class="flex justify-between">
+                <h5 class="text-[#4592FF] text-[18px]">Flights</h5>
+                <div><img src="./img/Bookmark.svg" alt="" /></div>
+              </div>
+              <h2 class="text-[#262D33] text-[18px] max-w-[400px]">
+                Passengers Suffer as Crowded Field Puts Pressure on Europe’s
+                Airlines
+              </h2>
+              <p class="text-[#4B5157] text-[14px] max-w-[400px]">
+                Weaker carriers have fallen by the wayside amid fierce
+                competition, while others have been hit by bad luck. The result:
+                thousands of canceled flights.
+              </p>
+              <div class="flex gap-2 items-center">
+                <h5 class="text-[#939699] text-[12px]">Aug 6</h5>
+                <div><img src="./img/Comment.svg" alt="" /></div>
+                <h5 class="text-[#939699] text-[12px]">342</h5>
+                <div><img src="./img/Heart.svg" alt="" /></div>
+                <h5 class="text-[#939699] text-[12px]">830</h5>
+              </div>
+            </div>
+          </div>
+        </div>
+        <hr class="border-t border-gray-300" />
+        <div class="md:flex flex-col gap-4 p-3 md:flex-row">
+          <img src="./imgs/food.png" alt="" />
+          <div>
+            <div class="flex flex-col gap-2">
+              <div class="flex justify-between">
+                <h5 class="text-[blue] text-[18px]">Flights</h5>
+                <div><img src="./img/Bookmark.svg" alt="" /></div>
+              </div>
+              <h2 class="text-[#262D33] text-[18px] max-w-[400px]">
+                Three Courses, 20 Euros: The Affordable Dining Renaissance in
+                Paris
+              </h2>
+              <p class="text-[#4B5157] text-[14px] max-w-[400px]">
+                Weaker carriers have fallen by the wayside amid fierce
+                competition, while others have been hit by bad luck. The result:
+                thousands of canceled flights.
+              </p>
+              <div class="flex gap-2 items-center">
+                <h5 class="text-[#939699] text-[12px]">Aug 6</h5>
+                <div><img src="./img/Comment.svg" alt="" /></div>
+                <h5 class="text-[#939699] text-[12px]">342</h5>
+                <div><img src="./img/Heart.svg" alt="" /></div>
+                <h5 class="text-[#939699] text-[12px]">830</h5>
+              </div>
+            </div>
+          </div>
+        </div>
+        <hr class="border-t border-gray-300" />
+        <div class="md:flex flex-col gap-4 p-3 md:flex-row">
+          <img src="./imgs/sciense.png" alt="" />
+          <div>
+            <div class="flex flex-col gap-2">
+              <div class="flex justify-between">
+                <h5 class="text-[green] text-[18px]">Flights</h5>
+                <div><img src="./img/Bookmark.svg" alt="" /></div>
+              </div>
+              <h2 class="text-[#262D33] text-[18px] max-w-[400px]">
+                Watch the High-Flying Physics of a Plant’s Exploding Fruits
+              </h2>
+              <p class="text-[#4B5157] text-[14px] max-w-[400px]">
+                Weaker carriers have fallen by the wayside amid fierce
+                competition, while others have been hit by bad luck. The result:
+                thousands of canceled flights.
+              </p>
+              <div class="flex gap-2 items-center">
+                <h5 class="text-[#939699] text-[12px]">Aug 6</h5>
+                <div><img src="./img/Comment.svg" alt="" /></div>
+                <h5 class="text-[#939699] text-[12px]">342</h5>
+                <div><img src="./img/Heart.svg" alt="" /></div>
+                <h5 class="text-[#939699] text-[12px]">830</h5>
+              </div>
+            </div>
+          </div>
+        </div>
+        <hr class="border-t border-gray-300" />
+        <div class="md:flex flex-col gap-4 p-3 md:flex-row">
+          <img src="./imgs/health.png" alt="" />
+          <div>
+            <div class="flex flex-col gap-2">
+              <div class="flex justify-between">
+                <h5 class="text-[yellow] text-[18px]">Flights</h5>
+                <div><img src="./img/Bookmark.svg" alt="" /></div>
+              </div>
+              <h2 class="text-[#262D33] text-[18px] max-w-[400px]">
+                How the Shape of Your Ears Affects What You Hear
+              </h2>
+              <p class="text-[#4B5157] text-[14px] max-w-[400px]">
+                Weaker carriers have fallen by the wayside amid fierce
+                competition, while others have been hit by bad luck. The result:
+                thousands of canceled flights.
+              </p>
+              <div class="flex gap-2 items-center">
+                <h5 class="text-[#939699] text-[12px]">Aug 6</h5>
+                <div><img src="./img/Comment.svg" alt="" /></div>
+                <h5 class="text-[#939699] text-[12px]">342</h5>
+                <div><img src="./img/Heart.svg" alt="" /></div>
+                <h5 class="text-[#939699] text-[12px]">830</h5>
+              </div>
+            </div>
+          </div>
+        </div>
+        <hr class="border-t border-gray-300" />
+        <div class="md:flex flex-col gap-4 p-3 md:flex-row">
+          <div><img src="./imgs/science2.png" alt="" /></div>
+          <div>
+            <div class="flex flex-col gap-2">
+              <div class="flex justify-between">
+                <h5 class="text-[black] text-[18px]">Flights</h5>
+                <div><img src="./img/Bookmark.svg" alt="" /></div>
+              </div>
+              <h2 class="text-[#262D33] text-[18px] max-w-[400px]">
+                Forests Protect the Climate. A Future With More Storms Would
+                Mean Trouble.
+              </h2>
+              <p class="text-[#4B5157] text-[14px] max-w-[400px]">
+                Weaker carriers have fallen by the wayside amid fierce
+                competition, while others have been hit by bad luck. The result:
+                thousands of canceled flights.
+              </p>
+              <div class="flex gap-2 items-center">
+                <h5 class="text-[#939699] text-[12px]">Aug 6</h5>
+                <div><img src="./img/Comment.svg" alt="" /></div>
+                <h5 class="text-[#939699] text-[12px]">342</h5>
+                <div><img src="./img/Heart.svg" alt="" /></div>
+                <h5 class="text-[#939699] text-[12px]">830</h5>
+              </div>
+            </div>
+          </div>
+        </div>
+        <hr class="border-t border-gray-300" />
+        <div class="md:flex flex-col gap-4 p-3 md:flex-row">
+          <img src="./imgs/art.png" alt="" />
+          <div>
+            <div class="flex flex-col gap-2">
+              <div class="flex justify-between">
+                <h5 class="text-[red] text-[18px]">Flights</h5>
+                <div><img src="./img/Bookmark.svg" alt="" /></div>
+              </div>
+              <h2 class="text-[#262D33] text-[18px] max-w-[400px]">
+                New Contemporary Institute Reverberates in Richmond’s Historic
+                Landscape
+              </h2>
+              <p class="text-[#4B5157] text-[14px] max-w-[400px]">
+                Weaker carriers have fallen by the wayside amid fierce
+                competition, while others have been hit by bad luck. The result:
+                thousands of canceled flights.
+              </p>
+              <div class="flex gap-2 items-center">
+                <h5 class="text-[#939699] text-[12px]">Aug 6</h5>
+                <div><img src="./img/Comment.svg" alt="" /></div>
+                <h5 class="text-[#939699] text-[12px]">342</h5>
+                <div><img src="./img/Heart.svg" alt="" /></div>
+                <h5 class="text-[#939699] text-[12px]">830</h5>
+              </div>
+            </div>
+          </div>
+        </div>
+        <hr class="border-t border-gray-300" />
+      </div>
+      <div class="md:col-span-1 bg-[#FFFFFF] p-3 rounded-lg">
+        <h3 class="text-[#262D33] text-[14px] py-3">Recommended for you</h3>
+        <hr />
+        <div class="items-center flex gap-2 py-3">
+          <div><img src="./imgs/15m.png" alt="" /></div>
+          <div class="flex flex-col gap-2">
+            <h4 class="text-[#4B5157] text-[14px]">
+              Office Meetings Leave <br />
+              the Office
+            </h4>
+            <p class="text-[#939699] text-[14px] max-w-[143px]">
+              15 minuts ago
+            </p>
+          </div>
+        </div>
+        <hr class="border-t border-gray-300" />
+        <div class="items-center flex gap-2 py-3">
+          <div><img src="./imgs/32m.png" alt="" /></div>
+          <div class="flex flex-col gap-2">
+            <h4 class="text-[#4B5157] text-[14px]">
+              Office Meetings Leave <br />
+              the Office
+            </h4>
+            <p class="text-[#939699] text-[14px] max-w-[143px]">
+              15 minuts ago
+            </p>
+          </div>
+        </div>
+        <hr class="border-t border-gray-300" />
+        <div class="items-center flex gap-2 py-3">
+          <div><img src="./imgs/38m.png" alt="" /></div>
+          <div class="flex flex-col gap-2">
+            <h4 class="text-[#4B5157] text-[14px]">
+              Office Meetings Leave <br />
+              the Office
+            </h4>
+            <p class="text-[#939699] text-[14px] max-w-[143px]">
+              15 minuts ago
+            </p>
+          </div>
+        </div>
+        <hr class="border-t border-gray-300" />
+        <div class="items-center flex gap-2 py-3">
+          <div><img src="./imgs/53m.png" alt="" /></div>
+          <div class="flex flex-col gap-2">
+            <h4 class="text-[#4B5157] text-[14px]">
+              Office Meetings Leave <br />
+              the Office
+            </h4>
+            <p class="text-[#939699] text-[14px] max-w-[143px]">
+              15 minuts ago
+            </p>
+          </div>
+        </div>
+        <hr class="border-t border-gray-300" />
+        <div class="items-center flex gap-2 py-3">
+          <div><img src="./imgs/1h.png" alt="" /></div>
+          <div class="flex flex-col gap-2">
+            <h4 class="text-[#4B5157] text-[14px]">
+              Office Meetings Leave <br />
+              the Office
+            </h4>
+            <p class="text-[#939699] text-[14px] max-w-[143px]">
+              15 minuts ago
+            </p>
+          </div>
+        </div>
+        <hr class="border-t border-gray-300" />
+        <div class="items-center flex gap-2 py-3">
+          <div><img src="./imgs/1h2.png" alt="" /></div>
+          <div class="flex flex-col gap-2">
+            <h4 class="text-[#4B5157] text-[14px]">
+              Office Meetings Leave <br />
+              the Office
+            </h4>
+            <p class="text-[#939699] text-[14px] max-w-[143px]">
+              15 minuts ago
+            </p>
+          </div>
+        </div>
+        <hr class="border-t border-gray-300" />
+        <div class="items-center flex gap-2 py-3">
+          <div><img src="./imgs/2h.png" alt="" /></div>
+          <div class="flex flex-col gap-2">
+            <h4 class="text-[#4B5157] text-[14px]">
+              Office Meetings Leave <br />
+              the Office
+            </h4>
+            <p class="text-[#939699] text-[14px] max-w-[143px]">
+              15 minuts ago
+            </p>
+          </div>
+        </div>
+        <hr class="border-t border-gray-300" />
+        <div
+          class="flex justify-center items-center py-3 text-[#262D33] text-[14px]"
+        >
+          <a class="hover:text-[red]" href="#">Read more</a>
+        </div>
+      </div>
+    </section>
+    <section
+      class="md:p-8 md:gap-6 md:bg-[#262D33] grid grid-cols-1 md:grid-cols-2 p-1"
+    >
+      <div
+        class="bg-center bg-[url('./imgs/sarahbg.png')] bg-cover p-5 rounded-lg mb-4 md:mb-0"
+      >
+        <button class="mb-2 px-2 py-1 bg-[#FF4F52] text-white text-[12px]">
+          Hot
+        </button>
+        <div class="flex flex-col mb-2 items-center">
+          <div><img src="./imgs/sarah.svg" alt="" /></div>
+          <p class="text-[14px] text-white my-1">By Sarah Jenkins</p>
+          <p class="text-[12px] text-white opacity-[40%] mb-6">Photographer</p>
+        </div>
+        <h2
+          class="max-w-[455px] text-white text-center text-[13px] md:text-[18px] mb-7 font-semibold md:text-[38px]"
+        >
+          Readers' Choice winners: Your wine country favorites
+        </h2>
+        <div class="justify-center flex">
+          <button
+            class="mb-12 bg-[#4592FF] text-[white] px-[36px] py-[8px] text-[14px] rounded-3xl flex gap-1 items-center"
+          >
+            <div><img src="./imgs/photos.png" alt="" /></div>
+            Watch Photos <span>26</span>
+          </button>
+        </div>
+        <div class="justify-center mb-8 flex">
+          <img src="./imgs/dots.png" alt="" />
+        </div>
+      </div>
+      <div class="flex flex-col gap-4">
+        <div class="md:justify-between px-7 bg-[#B4D1E0] md:flex">
+          <div>
+            <p class="text-[#6E99AE] text-[12px] my-4">Careers</p>
+            <h2
+              class="max-w-[243px] font-semibold text-[23px] text-[#262D33] mb-3"
+            >
+              Had a Job Interview but No Callback? Here’s What to Do
+            </h2>
+            <p class="max-w-[243px] text-[#4B5157] text-[14px] mb-3">
+              Try to understand the culture of the company where you want to
+              work and be authentic in your interview, experts emphasize
+            </p>
+            <button
+              class="bg-[#4592FF] text-[white] px-[22px] py-[8px] text-[14px] rounded-3xl mb-4 md:mb-0"
+            >
+              Read more →
+            </button>
+          </div>
+          <div><img src="./imgs/careergirl.png" alt="" /></div>
+        </div>
+        <div class="md:gap-8 md:flex">
+          <div class="p-5 border bg-white border-gray-400 rounded-xl mb-5">
+            <h3 class="text-[#262D33] text-[16px] mb-2">
+              Is Coffee Bad for Bones?
+            </h3>
+            <p class="text-[#4B5157] text-[14px] max-w-[270px] mb-2">
+              Coffee drinkers may excrete more calcium, but it doesn’t appear to
+              weaken bones
+            </p>
+            <p class="text-[#939699] text-[12px] mb-2">Oct 15</p>
+          </div>
+          <div class="p-5 border bg-white border-gray-400 rounded-xl mb-5">
+            <h3 class="text-[#262D33] text-[16px] mb-2">What We Manufacture</h3>
+            <p class="text-[#4B5157] text-[14px] max-w-[270px] mb-2">
+              A global history of the factory and the modern world that all
+              should read
+            </p>
+            <p class="text-[#939699] text-[12px] mb-2">Oct 15</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="py-12">
+      <h2
+        class="text-[23px] text-center md:text-[38px] mb-5 text-[#262D33] font-semibold"
+      >
+        Subscribe now and get 20% off
+      </h2>
+      <form
+        id="subscribe-form"
+        class="md:flex items-center justify-center space-x-2"
+      >
+        <input
+          type="email"
+          name="email"
+          placeholder="Enter your email"
+          required
+          class="px-3 py-2 md:mb-0 mb-3 border rounded-md focus:outline-none focus:ring-2 focus:ring-blue-400"
+        />
+        <button
+          type="submit"
+          class="px-3 py-2 bg-blue-500 text-white rounded-md hover:bg-blue-600 transition"
+        >
+          Subscribe
+        </button>
+      </form>
+    </section>
+    <footer class="md:px-[70px] px-3 py-6 bg-[#FFFFFF]">
+      <div
+        class="md:grid-cols-6 pb-[40px] grid grid-cols-2 gap-y-[7px] justify-between"
+      >
+        <div class="flex flex flex-col gap-3 text-[#4B5157] text-[14px]">
+          <h4 class="text-[black]">News</h4>
+          <p>Nation</p>
+          <p>World</p>
+          <p>Politics</p>
+          <p>Solar Eclipse</p>
+        </div>
+        <div class="flex flex flex-col gap-3 text-[#4B5157] text-[14px]">
+          <h4 class="text-[black]">Arts</h4>
+          <p>Art & Design</p>
+          <p>Movies</p>
+          <p>People</p>
+          <p>Video: Arts</p>
+          <p>Theater</p>
+        </div>
+        <div class="flex flex flex-col gap-3 text-[#4B5157] text-[14px]">
+          <h4 class="text-[black]">Travel</h4>
+          <p>Destinations</p>
+          <p>Flights</p>
+          <p>Business Travel</p>
+        </div>
+        <div class="flex flex flex-col gap-3 text-[#4B5157] text-[14px]">
+          <h4 class="text-[black]">Sports</h4>
+          <p>Olympics</p>
+          <p>Motor Sports</p>
+          <p>Volleyball</p>
+          <p>MMA</p>
+          <p>Cycling</p>
+        </div>
+        <div class="flex flex flex-col gap-3 text-[#4B5157] text-[14px]">
+          <h4 class="text-[black]">Tech</h4>
+          <p>Tech</p>
+          <p>Tech Columnists</p>
+          <p>Tech Reviews</p>
+          <p>Talking Tech</p>
+        </div>
+        <div class="flex flex flex-col gap-3 text-[#4B5157] text-[14px]">
+          <h4 class="text-[black]">Moneys</h4>
+          <p>Markets</p>
+          <p>Business</p>
+          <p>Personal Finance</p>
+          <p>Retirement</p>
+          <p>Careers</p>
+        </div>
+      </div>
+      <hr />
+      <div
+        class="md:items-center pt-[25px] flex flex-col gap-2 md:flex-row md:justify-between pb-[30px]"
+      >
+        <div
+          class="items-center flex gap-5 justify-center text-[#262D33] text-[14px]"
+        >
+          <div><img src="./imgs/logo.png" alt="" /></div>
+          <a href="#">Contact Us</a>
+          <a href="#">Work with Us</a>
+          <a href="#">Advertise</a>
+          <a href="#">Your Ad Choise</a>
+        </div>
+        <div class="gap-2 flex justify-center">
+          <img src="./imgs/Round with icon-3.svg" alt="" />
+          <img src="./imgs/Round with icon-2.svg" alt="" />
+          <img src="./imgs/Round with icon-1.svg" alt="" />
+          <img src="./imgs/Round with icon.svg" alt="" />
+        </div>
+      </div>
+      <hr />
+      <div
+        class="md:items-center pt-[25px] md:flex md:justify-between text-[#939699] text-[14px]"
+      >
+        <p class="hidden md:block">
+          Universal’s business concept is to offer fashion and quality at the
+          best price in a sustainable way. Universal has since it was <br />
+          founded in 2015 grown into one of the world's leading fashion
+          companies.
+        </p>
+        <a href="#">© 2019 Universal UI Kit</a>
+      </div>
+    </footer>
+    <script src="./main.js"></script>
+  </body>
 </html>
